@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jubairiya.kp — Real Estate Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#">Jubairiya<span>.kp</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <ul class="nav-links" id="navLinks">
+      <li class="nav-links-close-row">
+        <button class="nav-close" id="navClose" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <h2 class="hero-label">Real Estate Graphic Designer</h2>
+      <h1 class="hero-h1">Portfolio<br /><span class="hero-year"></span></h1>
+      <h3 class="hero-name">Jubairiya.kp</h3>
+     
+      <div class="hero-actions">
+        <a href="#works" class="btn-solid">View Work</a>
+        <a href="#contact" class="btn-text">Get in Touch →</a>
+      </div>
+    </div>
+
+    <div class="hero-right" aria-hidden="true">
+      <svg class="hero-svg" viewBox="-120 0 600 700" fill="none"
+           xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <rect class="ln g1" x="160" y="80"  width="200" height="320" stroke-width="1.2"/>
+        <rect class="ln g2" x="200" y="130" width="140" height="200" stroke-width="1.2"/>
+        <rect class="ln g3" x="220" y="310" width="160" height="140" stroke-width="1.2"/>
+        <rect class="ln g4" x="340" y="100" width="80"  height="260" stroke-width="1.2"/>
+        <line class="ln g5" x1="60"  y1="480" x2="540" y2="480" stroke-width="1.2"/>
+        <line class="ln g2" x1="130" y1="60"  x2="130" y2="440" stroke-width="0.7"/>
+        <line class="ln g3" x1="280" y1="40"  x2="280" y2="500" stroke-width="0.7"/>
+        <line class="ln g1" x1="390" y1="90"  x2="390" y2="520" stroke-width="0.7"/>
+        <line class="ln g4" x1="90"  y1="150" x2="460" y2="150" stroke-width="0.7"/>
+        <line class="ln g2" x1="80"  y1="260" x2="500" y2="260" stroke-width="0.7"/>
+        <line class="ln g3" x1="100" y1="370" x2="480" y2="370" stroke-width="0.7"/>
+        <rect class="ln g5" x="240" y="60"  width="80"  height="60"  stroke-width="0.7"/>
+        <rect class="ln g1" x="350" y="200" width="60"  height="90"  stroke-width="0.7"/>
+        <line class="ln g5" x1="360" y1="310" x2="540" y2="310" stroke-width="0.4"/>
+        <line class="ln g2" x1="80"  y1="510" x2="420" y2="510" stroke-width="0.4"/>
+        <line class="ln g4" x1="140" y1="530" x2="380" y2="530" stroke-width="0.4"/>
+        <rect class="ln g4" x="150" y="310" width="40" height="50" stroke-width="0.4"/>
+        <rect class="ln g3" x="400" y="380" width="50" height="60" stroke-width="0.4"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="mi">Social Media Design <em>◆</em></span>
+      <span class="mi">Property Marketing <em>◆</em></span>
+      <span class="mi">Billboard Design <em>◆</em></span>
+      <span class="mi">Brochure and Print <em>◆</em></span>
+      <span class="mi">Brand Identity <em>◆</em></span>
+      <span class="mi">AI Assisted Design <em>◆</em></span>
+      <span class="mi">Web Design <em>◆</em></span>
+      <span class="mi">Social Media Design <em>◆</em></span>
+      <span class="mi">Property Marketing <em>◆</em></span>
+      <span class="mi">Billboard Design <em>◆</em></span>
+      <span class="mi">Brochure and Print <em>◆</em></span>
+      <span class="mi">Brand Identity <em>◆</em></span>
+      <span class="mi">AI Assisted Design <em>◆</em></span>
+      <span class="mi">Web Design <em>◆</em></span>
+    </div>
+  </div>
+
+
+  <!-- ═══ WORKS ═══ -->
+  <section id="works">
+    <div class="sec-intro reveal">
+      <div class="sec-tag">
+        <span>01</span>
+        <div class="sec-tag-line"></div>
+        Selected Work
+      </div>
+      <div class="sec-intro-right">
+        <h2 class="sec-title">Projects that<br /><em>define spaces</em></h2>
+        <p class="sec-sub">A curated selection of real estate design, from social content to large format print campaigns.</p>
+      </div>
+    </div>
+
+    <div class="works-tabs reveal">
+      <button class="tab-btn active" data-cat="all">All Work</button>
+      <button class="tab-btn" data-cat="social">Social Media</button>
+      <button class="tab-btn" data-cat="poster">Poster</button>
+      <button class="tab-btn" data-cat="billboard">Billboard</button>
+      <button class="tab-btn" data-cat="brochure">Brochure</button>
+      <button class="tab-btn" data-cat="ai">AI Design</button>
+      <button class="tab-btn" data-cat="web">Web Design</button>
+    </div>
+
+    <div class="works-grid">
+
+      <div class="work-card visible" data-cat="social" onclick="window.location='social.html'">
+        <div class="wc-thumb">
+          <img class="real-img" src="images/social.png" alt="Social Media Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">Social Media</span>
+            <h3 class="wc-name">Instagram and Social Content</h3>
+          </div>
+          <div class="wc-num">01</div>
+        </div>
+      </div>
+
+      <div class="work-card visible" data-cat="poster" onclick="window.location='poster.html'">
+        <div class="wc-thumb">
+          <img class="real-img" src="images/posterf.jpg" alt="Poster Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">Print</span>
+            <h3 class="wc-name">Poster and Flyer Design</h3>
+          </div>
+          <div class="wc-num">02</div>
+        </div>
+      </div>
+
+      <div class="work-card visible" data-cat="billboard" onclick="window.location='billboard.html'">
+        <div class="wc-thumb">
+           <img class="real-img" src="images/billboardf.jpg" alt="Billboard Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">Outdoor</span>
+            <h3 class="wc-name">Billboard Design</h3>
+          </div>
+          <div class="wc-num">03</div>
+        </div>
+      </div>
+
+      <div class="work-card visible" data-cat="brochure" onclick="window.location='brochure.html'">
+        <div class="wc-thumb">
+          <img class="real-img" src="images/brocher.jpg" alt="Brochure Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">Print</span>
+            <h3 class="wc-name">Brochure Design</h3>
+          </div>
+          <div class="wc-num">04</div>
+        </div>
+      </div>
+
+      <div class="work-card visible" data-cat="ai" onclick="window.location='ai.html'">
+        <div class="wc-thumb">
+          <img class="real-img" src="images/aif.jpg" alt="AI Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">AI Assisted</span>
+            <h3 class="wc-name">Design with AI</h3>
+          </div>
+          <div class="wc-num">05</div>
+        </div>
+      </div>
+
+      <div class="work-card visible" data-cat="web" onclick="window.location='web.html'">
+        <div class="wc-thumb">
+           <img class="real-img" src="images/web.jpg" alt="Web Design" />
+          <div class="wc-overlay"><span>View Project →</span></div>
+        </div>
+        <div class="wc-foot">
+          <div>
+            <span class="wc-tag">UI / Visual</span>
+            <h3 class="wc-name">Web Design</h3>
+          </div>
+          <div class="wc-num">06</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- ═══ PROCESS ═══ -->
+  <section id="process" class="sec-dark">
+    <div class="sec-intro reveal">
+      <div class="sec-tag sec-tag--light">
+        <span>02</span>
+        <div class="sec-tag-line"></div>
+        My Process
+      </div>
+      <div class="sec-intro-right">
+        <h2 class="sec-title">A clear process,<br /><em>every time</em></h2>
+        <p class="sec-sub">From the first brief to the final file, collaborative, transparent, built around your timeline.</p>
+      </div>
+    </div>
+
+    <div class="proc-steps">
+
+      <div class="proc-step reveal">
+        <div class="ps-head">
+          <span class="ps-n">01</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Read the Brief</h3>
+        <p class="ps-desc">Understand scope, goals, and deadlines before anything else.</p>
+      </div>
+
+      <div class="proc-step reveal d1">
+        <div class="ps-head">
+          <span class="ps-n">02</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Clarify and Align</h3>
+        <p class="ps-desc">Ask the right questions before starting any creative work.</p>
+      </div>
+
+      <div class="proc-step reveal d2">
+        <div class="ps-head">
+          <span class="ps-n">03</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Collect References</h3>
+        <p class="ps-desc">Research and inspiration to ground the creative direction.</p>
+      </div>
+
+      <div class="proc-step reveal">
+        <div class="ps-head">
+          <span class="ps-n">04</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Design and Iterate</h3>
+        <p class="ps-desc">First draft, then refined based on feedback until right.</p>
+      </div>
+
+      <div class="proc-step reveal d1">
+        <div class="ps-head">
+          <span class="ps-n">05</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.41"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Review and Revise</h3>
+        <p class="ps-desc">Structured rounds, never open ended, always purposeful.</p>
+      </div>
+
+      <div class="proc-step reveal d2">
+        <div class="ps-head">
+          <span class="ps-n">06</span>
+          <div class="ps-line"></div>
+        </div>
+        <div class="ps-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+        </div>
+        <h3 class="ps-title">Deliver and Support</h3>
+        <p class="ps-desc">All final files exported and ready to publish or print.</p>
+      </div>
+
+    </div>
+
+    <div class="feedback reveal">
+      <div class="fb-label">Feedback Loop</div>
+      <div class="fb-stages">
+        <div class="fb-s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          You Share Feedback
+        </div>
+        <span class="fb-arr">→</span>
+        <div class="fb-s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          I Analyse and Refine
+        </div>
+        <span class="fb-arr">→</span>
+        <div class="fb-s fb-s--accent">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          We Approve Together
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about">
+    <div class="about-left">
+      <div class="sec-tag reveal">
+        <span>03</span>
+        <div class="sec-tag-line"></div>
+        About Me
+      </div>
+      <h2 class="about-title reveal">Design is how<br />I make spaces<br /><em>speak.</em></h2>
+      <p class="about-sig reveal">Jubairiya.kp</p>
+      <p class="about-body reveal">I am a real estate graphic designer specialising in visuals that move people and properties. From Instagram content that stops the scroll to print collateral that commands attention, I work at the intersection of beauty and strategy.</p>
+      <p class="about-body reveal d1">Every project starts with understanding what you are selling and who you are selling it to. The design follows from there.</p>
+      <div class="about-exp reveal d2">
+        <div class="ae-block">
+          <span class="ae-num">2+</span>
+          <span class="ae-lbl">Years in<br/>Graphic Design</span>
+        </div>
+        <div class="ae-rule"></div>
+        <div class="ae-block">
+          <span class="ae-num">50+</span>
+          <span class="ae-lbl">Designs <br/>Completed</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <div class="about-block reveal">
+        <div class="ab-label">Design Tools</div>
+        <div class="tools-grid">
+          <div class="tool-tile"><div class="tt-abbr">Ps</div><div class="tt-name">Photoshop</div><div class="tt-level">Expert</div></div>
+          <div class="tool-tile"><div class="tt-abbr">Ai</div><div class="tt-name">Illustrator</div><div class="tt-level">Advanced</div></div>
+          <div class="tool-tile"><div class="tt-abbr">Id</div><div class="tt-name">InDesign</div><div class="tt-level">Advanced</div></div>
+          <div class="tool-tile"><div class="tt-abbr">Ae</div><div class="tt-name">After Effects</div><div class="tt-level">Proficient</div></div>
+        </div>
+      </div>
+      <div class="about-block reveal d1">
+        <div class="ab-label">AI Tools</div>
+        <div class="tag-row">
+          <span class="tag">Midjourney</span>
+          <span class="tag">Adobe Firefly</span>
+          <span class="tag">ChatGPT</span>
+          <span class="tag">Nano Banana</span>
+          <span class="tag">Claude</span>
+        </div>
+      </div>
+      <div class="about-block reveal d2">
+        <div class="ab-label">Specialisations</div>
+        <div class="tag-row">
+          <span class="tag tag--accent">Social Media</span>
+          <span class="tag tag--accent">Instagram Content</span>
+          <span class="tag tag--accent">Property Marketing</span>
+          <span class="tag">Billboard Design</span>
+          <span class="tag">Brochure and Print</span>
+          <span class="tag">Brand Identity</span>
+          <span class="tag">Typography</span>
+          <span class="tag">Colour Theory</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="sec-dark">
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <div class="sec-tag sec-tag--light reveal">
+          <span>04</span>
+          <div class="sec-tag-line"></div>
+          Let's Work Together
+        </div>
+        <h2 class="contact-title reveal">Have a project<br /><em>in mind?</em></h2>
+      </div>
+
+      <div class="contact-card reveal">
+        <div class="cc-corner cc-corner--tl"></div>
+        <div class="cc-corner cc-corner--tr"></div>
+        <div class="cc-corner cc-corner--bl"></div>
+        <div class="cc-corner cc-corner--br"></div>
+
+        <div class="cc-label">Send a Message</div>
+
+        <div class="cc-email-block">
+          <span class="cc-hint">Drop me an email at</span>
+          <a href="mailto:jubairiya.work@email.com" class="cc-email">jubairiya.work@email.com</a>
+        </div>
+
+        <div class="cc-rule"></div>
+
+        <div class="cc-social-block">
+          <span class="cc-hint">Find me on</span>
+          <a href="https://www.linkedin.com/in/jubairiya-kp-960342340/" class="cc-social-link" target="_blank" rel="noopener">
+            LinkedIn <span class="cc-social-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="foot-logo">Jubairiya<span>.kp</span></div>
+    <div class="foot-copy">© 2026 Jubairiya.kp All rights reserved</div>
+    <a href="#home" class="foot-top">Back to Top ↑</a>
+  </footer>
+
+
+  <!-- ═══ GALLERY LIGHTBOX ═══ -->
+  <div class="glb" id="glb">
+    <div class="glb-back" id="glbBg"></div>
+    <div class="glb-inner">
+      <button class="glb-close" id="glbClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="glb-stage">
+        <div class="glb-track" id="glbTrack"></div>
+      </div>
+      <button class="glb-prev" id="glbPrev" aria-label="Previous">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="glb-next" id="glbNext" aria-label="Next">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+    <div class="glb-foot">
+      <div class="glb-dots" id="glbDots"></div>
+      <div class="glb-caption" id="glbCaption"></div>
+      <div class="glb-counter" id="glbCounter"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
